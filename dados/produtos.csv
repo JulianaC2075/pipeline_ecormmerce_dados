@@ -1,0 +1,11 @@
+id_produto,nome_produto,categoria,preco
+1,Notebook Dell Inspiron,Eletrônicos,3500.00
+2,Mouse Logitech,Periféricos,120.00
+3,Teclado Mecânico,Periféricos,250.00
+4,Monitor LG 24,Eletrônicos,899.90
+5,Cadeira Gamer,Móveis,950.00
+6,Headset HyperX,Periféricos,320.00
+7,Smartphone Samsung,Eletrônicos,2200.00
+8,Webcam Full HD,Periféricos,180.00
+9,Mesa Escritório,Móveis,700.00
+10,Tablet Lenovo,Eletrônicos,1300.00

@@ -1,0 +1,11 @@
+id_cliente,nome,email,cidade,estado,data_cadastro
+1,Ana Souza,ana.souza@email.com,São Paulo,SP,2024-01-10
+2,Carlos Lima,carlos.lima@email.com,Rio de Janeiro,RJ,2024-01-15
+3,Mariana Alves,mariana.alves@email.com,Belo Horizonte,MG,2024-02-01
+4,João Pereira,joao.pereira@email.com,Curitiba,PR,2024-02-12
+5,Fernanda Rocha,fernanda.rocha@email.com,Salvador,BA,2024-03-05
+6,Rafael Martins,rafael.martins@email.com,Fortaleza,CE,2024-03-18
+7,Beatriz Costa,beatriz.costa@email.com,Recife,PE,2024-04-02
+8,Lucas Almeida,lucas.almeida@email.com,Porto Alegre,RS,2024-04-20
+9,Patrícia Gomes,patricia.gomes@email.com,Brasília,DF,2024-05-08
+10,Thiago Ribeiro,thiago.ribeiro@email.com,Goiânia,GO,2024-05-22

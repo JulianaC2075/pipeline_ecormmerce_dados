@@ -1,0 +1,16 @@
+id_pedido,id_cliente,id_produto,data_pedido,quantidade,status_pedido,canal_venda
+1001,1,1,2024-06-01,1,Entregue,Site
+1002,2,2,2024-06-02,2,Entregue,Marketplace
+1003,3,4,2024-06-03,1,Cancelado,Site
+1004,4,7,2024-06-05,1,Entregue,App
+1005,5,5,2024-06-07,1,Em transporte,Site
+1006,6,3,2024-06-08,2,Entregue,Marketplace
+1007,7,6,2024-06-10,1,Entregue,App
+1008,8,8,2024-06-12,3,Entregue,Site
+1009,9,9,2024-06-15,1,Em transporte,Marketplace
+1010,10,10,2024-06-18,1,Entregue,App
+1011,1,2,2024-06-20,1,Entregue,Site
+1012,3,6,2024-06-22,1,Cancelado,Marketplace
+1013,5,7,2024-06-25,1,Entregue,App
+1014,2,3,2024-06-27,1,Entregue,Site
+1015,4,8,2024-06-30,2,Entregue,Marketplace

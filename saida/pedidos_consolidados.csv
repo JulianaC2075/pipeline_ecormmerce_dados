@@ -1,0 +1,14 @@
+﻿id_pedido,id_cliente,id_produto,data_pedido,quantidade,status_pedido,canal_venda,nome,email,cidade,estado,data_cadastro,nome_produto,categoria,preco,id_pagamento,forma_pagamento,status_pagamento,valor_total
+1001,1,1,2024-06-01,1,Entregue,Site,Ana Souza,ana.souza@email.com,São Paulo,SP,2024-01-10,Notebook Dell Inspiron,Eletrônicos,3500.0,1,Cartão de Crédito,Aprovado,3500.0
+1002,2,2,2024-06-02,2,Entregue,Marketplace,Carlos Lima,carlos.lima@email.com,Rio de Janeiro,RJ,2024-01-15,Mouse Logitech,Periféricos,120.0,2,Pix,Aprovado,240.0
+1004,4,7,2024-06-05,1,Entregue,App,João Pereira,joao.pereira@email.com,Curitiba,PR,2024-02-12,Smartphone Samsung,Eletrônicos,2200.0,4,Cartão de Crédito,Aprovado,2200.0
+1005,5,5,2024-06-07,1,Em transporte,Site,Fernanda Rocha,fernanda.rocha@email.com,Salvador,BA,2024-03-05,Cadeira Gamer,Móveis,950.0,5,Pix,Aprovado,950.0
+1006,6,3,2024-06-08,2,Entregue,Marketplace,Rafael Martins,rafael.martins@email.com,Fortaleza,CE,2024-03-18,Teclado Mecânico,Periféricos,250.0,6,Cartão de Crédito,Aprovado,500.0
+1007,7,6,2024-06-10,1,Entregue,App,Beatriz Costa,beatriz.costa@email.com,Recife,PE,2024-04-02,Headset HyperX,Periféricos,320.0,7,Boleto,Aprovado,320.0
+1008,8,8,2024-06-12,3,Entregue,Site,Lucas Almeida,lucas.almeida@email.com,Porto Alegre,RS,2024-04-20,Webcam Full HD,Periféricos,180.0,8,Pix,Aprovado,540.0
+1009,9,9,2024-06-15,1,Em transporte,Marketplace,Patrícia Gomes,patricia.gomes@email.com,Brasília,DF,2024-05-08,Mesa Escritório,Móveis,700.0,9,Cartão de Crédito,Pendente,700.0
+1010,10,10,2024-06-18,1,Entregue,App,Thiago Ribeiro,thiago.ribeiro@email.com,Goiânia,GO,2024-05-22,Tablet Lenovo,Eletrônicos,1300.0,10,Pix,Aprovado,1300.0
+1011,1,2,2024-06-20,1,Entregue,Site,Ana Souza,ana.souza@email.com,São Paulo,SP,2024-01-10,Mouse Logitech,Periféricos,120.0,11,Cartão de Crédito,Aprovado,120.0
+1013,5,7,2024-06-25,1,Entregue,App,Fernanda Rocha,fernanda.rocha@email.com,Salvador,BA,2024-03-05,Smartphone Samsung,Eletrônicos,2200.0,13,Pix,Aprovado,2200.0
+1014,2,3,2024-06-27,1,Entregue,Site,Carlos Lima,carlos.lima@email.com,Rio de Janeiro,RJ,2024-01-15,Teclado Mecânico,Periféricos,250.0,14,Cartão de Crédito,Aprovado,250.0
+1015,4,8,2024-06-30,2,Entregue,Marketplace,João Pereira,joao.pereira@email.com,Curitiba,PR,2024-02-12,Webcam Full HD,Periféricos,180.0,15,Pix,Aprovado,360.0

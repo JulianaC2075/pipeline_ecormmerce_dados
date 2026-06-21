@@ -1,0 +1,16 @@
+id_pagamento,id_pedido,forma_pagamento,status_pagamento
+1,1001,Cartão de Crédito,Aprovado
+2,1002,Pix,Aprovado
+3,1003,Boleto,Estornado
+4,1004,Cartão de Crédito,Aprovado
+5,1005,Pix,Aprovado
+6,1006,Cartão de Crédito,Aprovado
+7,1007,Boleto,Aprovado
+8,1008,Pix,Aprovado
+9,1009,Cartão de Crédito,Pendente
+10,1010,Pix,Aprovado
+11,1011,Cartão de Crédito,Aprovado
+12,1012,Boleto,Estornado
+13,1013,Pix,Aprovado
+14,1014,Cartão de Crédito,Aprovado
+15,1015,Pix,Aprovado

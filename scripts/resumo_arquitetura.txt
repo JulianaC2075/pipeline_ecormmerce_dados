@@ -1,0 +1,28 @@
+Arquitetura proposta para pipeline de dados em e-commerce
+
+1. Fontes de dados
+- clientes.csv: dados cadastrais dos clientes
+- produtos.csv: catálogo de produtos
+- pedidos.csv: pedidos realizados no e-commerce
+- pagamentos.csv: formas e status de pagamento
+
+2. Ingestão
+Os dados são coletados a partir de arquivos CSV, simulando fontes heterogêneas de um ambiente real de e-commerce, como banco transacional, APIs externas e arquivos exportados de sistemas internos.
+
+3. Processamento e transformação
+O script Python pipeline_ecommerce.py utiliza Pandas para ler, integrar e transformar os dados. Nessa etapa, são realizados joins entre clientes, produtos, pedidos e pagamentos, além do cálculo do valor total de cada pedido.
+
+4. Tratamento de qualidade
+Pedidos cancelados e pagamentos estornados são removidos da visão analítica principal, garantindo maior confiabilidade nos indicadores finais.
+
+5. Armazenamento analítico
+Os dados tratados são salvos em arquivos CSV consolidados e também em um banco SQLite chamado ecommerce_analytics.db, representando uma camada analítica semelhante a um Data Warehouse simplificado.
+
+6. Análise
+Foram criados indicadores de vendas por categoria, vendas por estado, vendas por canal e produtos mais vendidos. Também foram criadas consultas SQL para análise dos dados consolidados.
+
+7. Visualização
+Foram gerados gráficos em PNG para apoiar a interpretação dos dados e a apresentação dos resultados.
+
+8. Segurança e governança
+Em uma solução real em nuvem, seriam aplicadas práticas como controle de acesso por perfil, criptografia dos dados, logs de auditoria, catálogo de dados, versionamento e monitoramento do pipeline.
